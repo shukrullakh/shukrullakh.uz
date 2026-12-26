@@ -31,7 +31,7 @@ export default function App() {
   }, [location.pathname, location.hash, shouldReduceMotion]);
 
   useEffect(() => {
-    let title = `Shukrullakh — ${t('heroEyebrow')}`;
+    let title = `Shukrullakh — Software Engineer`;
     if (location.pathname === '/projects') {
       title = `${t('navProjects')} — Shukrullakh`;
     } else if (location.pathname.startsWith('/projects/')) {
