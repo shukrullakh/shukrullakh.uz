@@ -60,7 +60,7 @@ export const projects: Project[] = [
     tags: ['Django', 'DRF', 'React', 'TypeScript'],
     artTone: '1',
     coverImage: {
-      src: '/assets/tcamp-card.png',
+      src: '/assets/projects/tcamp-card.png',
       alt: {
         en: 'TCamp create account page interface screenshot',
         uz: 'TCamp ro‘yxatdan o‘tish sahifasi skrinshoti',

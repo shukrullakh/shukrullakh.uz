@@ -13,7 +13,7 @@ export const profile: Profile = {
   name: 'Shukrullakh Nuriddinov',
   displayName: 'Shukrullakh',
   wordmark: 'SH',
-  logoUrl: '/assets/aistudio/2026-10-08_00.06.00_5bb4a050.jpg',
+  logoUrl: '/assets/logo.jpg',
   role: {
     en: 'Software Engineer',
     uz: 'Dasturchi muhandis',
@@ -27,7 +27,7 @@ export const profile: Profile = {
     uz: 'Puxta muhandislik, toza arxitektura va amaliy yondashuv orqali g‘oyalarni ishlaydigan dasturiy yechimlarga aylantiraman.',
   },
   portrait: {
-    src: '/assets/aistudio/file_00000000b77481f4b733709c54703601_f9944cb7.png',
+    src: '/assets/hero.png',
     alt: {
       en: 'Portrait of Shukrullakh Nuriddinov',
       uz: 'Shukrullakh Nuriddinov portreti',

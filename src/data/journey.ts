@@ -15,7 +15,7 @@ export const journey: JourneyItem[] = [
     },
     description: {
       en: 'Studying Software Engineering at Tashkent University of Information Technologies.',
-      uz: 'Toshkent axborot texnologiyalari universitetida dasturiy injiniring yo‘nalishida tahsil olaman.',
+      uz: 'Toshkent Axborot Texnologiyalari Universitetida dasturiy injiniring yo‘nalishida tahsil olaman.',
     },
   },
   {
@@ -38,8 +38,8 @@ export const journey: JourneyItem[] = [
       uz: 'Mahsulot yaratish',
     },
     description: {
-      en: 'Developing and refining TCamp, FinBridge, auto_premium, and Python Roadmap through continuous iteration.',
-      uz: 'TCamp, FinBridge, auto_premium va Python Roadmap ustida izchil ishlab, ularni bosqichma-bosqich rivojlantirib boraman.',
+      en: 'Developing and refining TCamp, FinBridge and Python Roadmap through continuous iteration.',
+      uz: 'TCamp, FinBridge va Python Roadmap ustida izchil ishlab, ularni bosqichma-bosqich rivojlantirib boraman.',
     },
   },
 ];

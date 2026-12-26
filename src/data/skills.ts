@@ -50,7 +50,10 @@ export const skills: Skill[] = [
   },
   {
     mark: '06',
-    name: { en: 'Python · TypeScript · SQL · HTML/CSS', uz: 'Python · TypeScript · SQL · HTML/CSS' },
+    name: { 
+      en: 'Python · C++ · JavaScript · TypeScript · SQL · HTML/CSS',
+      uz: 'Python · C++ · JavaScript · TypeScript · SQL · HTML/CSS' ,
+    },
     category: 'languages',
     state: 'active',
     stateLabel: { en: 'Languages', uz: 'Tillar' },

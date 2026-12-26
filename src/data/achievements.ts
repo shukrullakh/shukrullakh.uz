@@ -12,5 +12,20 @@ import type { Achievement } from '../types/portfolio';
  *   description: { en: 'Short verified description.', uz: 'Qisqa tasdiqlangan tavsif.' },
  *   link: 'https://example.com',
  * },
+ * 
+ * export const achievements: Achievement[] = [
+    {
+        id: 'tuit-scholarship',
+        title: { en: 'TUIT Scholarship', uz: 'TUIT stipendiyasi' },
+        issuer: 'Tashkent University of Information Technologies',
+        dateLabel: '2025',
+        description: {
+            en: 'Awarded a scholarship for academic excellence in Software Engineering.',
+            uz: 'Dasturiy injiniring bo‘yicha akademik muvaffaqiyat uchun stipendiya bilan taqdirlandi.',
+        },
+        link: 'https://tuit.uz/',   
+    },
+];
+
  */
 export const achievements: Achievement[] = [];
