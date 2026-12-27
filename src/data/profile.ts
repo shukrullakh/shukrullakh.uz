@@ -13,7 +13,7 @@ export const profile: Profile = {
   name: 'Shukrullakh Nuriddinov',
   displayName: 'Shukrullakh',
   wordmark: 'SH',
-  logoUrl: '/assets/logo.jpg',
+  logoUrl: '/logo.svg',
   role: {
     en: 'Software Engineer',
     uz: 'Dasturchi muhandis',

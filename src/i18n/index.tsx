@@ -99,7 +99,7 @@ const messages: Record<Locale, Dictionary> = {
     contactPlaceholder: 'Public email and social links: [Added once confirmed]',
 
     // Footer & inner pages
-    footer: 'BUILT WITH CLARITY · 2026',
+    footer: 'ALWAYS IN PROGRESS · 2026',
     backTop: 'Back to top ↑',
     pageTitle1: 'Things in',
     pageTitle2: 'motion.',
@@ -118,8 +118,8 @@ const messages: Record<Locale, Dictionary> = {
     linksTitle: 'Links',
     nextProject: 'NEXT PROJECT',
     notFound: '404 · PAGE NOT FOUND',
-    lost1: 'Lost in',
-    lost2: 'the margins.',
+    lost1: 'Not every path leads to ',
+    lost2: 'the right place.',
     home: 'Return home',
     skip: 'Skip to content',
   },
@@ -150,9 +150,9 @@ const messages: Record<Locale, Dictionary> = {
 
     // Hero qismi
     heroEyebrow: 'SHUKRULLAKH NURIDDINOV · TOSHKENT, UZ',
-    heroLine1: 'G‘oyalarni',
-    heroLine2: 'ishonchli tizimga',
-    heroLine3: 'aylantiraman',
+    heroLine1: 'G‘oyalardan',
+    heroLine2: 'ishonchli-',
+    heroLine3: 'tizimlargacha',
     heroDiscipline: 'Dasturiy injiniring · Backend dasturlash · Mahsulot yaratish',
     heroIntro:
       'Puxta muhandislik, toza arxitektura va amaliy yondashuv orqali g‘oyalarni ishlaydigan dasturiy yechimlarga aylantiraman.',
@@ -207,7 +207,7 @@ const messages: Record<Locale, Dictionary> = {
     contactPlaceholder: 'Ommaviy email va ijtimoiy havolalar: [Tasdiqlangandan so‘ng ulanadi]',
 
     // Footer va ichki sahifalar
-    footer: 'ANIQLIK BILAN YARATILDI · 2026',
+    footer: 'DOIM RIVOJLANISHDA · 2026',
     backTop: 'Yuqoriga ↑',
     pageTitle1: 'Harakatdagi',
     pageTitle2: 'loyihalar.',
@@ -226,8 +226,8 @@ const messages: Record<Locale, Dictionary> = {
     linksTitle: 'Havolalar',
     nextProject: 'KEYINGI LOYIHA',
     notFound: '404 · SAHIFA TOPILMADI',
-    lost1: 'Sahifa',
-    lost2: 'topilmadi.',
+    lost1: 'Barcha yo‘llar ham to‘g‘ri',
+    lost2: 'manzilga eltmaydi.',
     home: 'Bosh sahifaga qaytish',
     skip: 'Asosiy kontentga o‘tish',
   },

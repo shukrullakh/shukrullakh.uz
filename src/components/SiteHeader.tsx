@@ -43,11 +43,22 @@ export function SiteHeader() {
           className="inline-flex shrink-0 items-center transition-opacity hover:opacity-80"
         >
           {profile.logoUrl ? (
-            <img
-              src={profile.logoUrl}
-              alt={`${profile.displayName} logo`}
-              className="h-9 w-9 rounded-md border border-[var(--line)] object-cover"
-            />
+            <span className="inline-flex items-center">
+              <img
+                src={theme === 'dark' ? '/logo-dark.svg' : profile.logoUrl}
+                alt=""
+                aria-hidden="true"
+                className="h-11 w-11 shrink-0 object-contain"
+              />
+              <span className="flex flex-col leading-none">
+                <span className="text-[15px] font-bold tracking-[-0.04em] text-[var(--ink)]">
+                  shukrullakh.uz
+                </span>
+                <span className="mt-1.5 font-mono-meta text-[10px] tracking-[0.08em] text-[var(--muted)]">
+                  let it happen
+                </span>
+              </span>
+            </span>
           ) : (
             <span className="font-editorial text-2xl font-semibold tracking-[-0.04em] text-[var(--ink)] whitespace-nowrap">
               {profile.wordmark}
@@ -95,7 +106,7 @@ export function SiteHeader() {
                       {active ? (
                         <motion.span
                           layoutId="nav-active-underline"
-                          transition={{ duration: 0.3, ease: EDITORIAL_EASE }}
+                          transition={{ duration: 0.4, ease: EDITORIAL_EASE }}
                           className="absolute inset-x-0 -bottom-1.5 h-[1.5px] bg-[var(--accent)]"
                         />
                       ) : null}
@@ -111,8 +122,14 @@ export function SiteHeader() {
           <div
             role="group"
             aria-label={t('languageLabel')}
-            className="flex items-center rounded-full border border-[var(--line)] p-0.5"
+            className="relative flex h-9 w-[76px] items-center rounded-full border border-[var(--line)] p-0.5"
           >
+            <motion.span
+              aria-hidden="true"
+              className="pointer-events-none absolute left-0.5 top-0.5 h-8 w-[35px] rounded-full bg-[var(--ink)]"
+              animate={{ x: locale === 'en' ? 0 : 35 }}
+              transition={{ duration: 0.4, ease: [0.35, 0.1, 0.59, 0.93] }}
+            />
             {LANGUAGES.map((lang) => {
               const active = locale === lang.code;
               return (
@@ -123,19 +140,12 @@ export function SiteHeader() {
                   aria-pressed={active}
                   aria-label={lang.name}
                   onClick={() => setLocale(lang.code)}
-                  className={`relative rounded-full px-2.5 py-1.5 font-mono-meta text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors ${
+                  className={`relative flex h-8 w-[35px] items-center justify-center rounded-full font-mono-meta text-[11px] font-medium whitespace-nowrap shrink-0 transition-colors ${
                     active
                       ? 'text-[var(--bg)]'
                       : 'text-[var(--muted)] hover:text-[var(--ink)]'
                   }`}
                 >
-                  {active ? (
-                    <motion.span
-                      layoutId="lang-pill-active"
-                      transition={{ duration: 0.25, ease: EDITORIAL_EASE }}
-                      className="absolute inset-0 rounded-full bg-[var(--ink)]"
-                    />
-                  ) : null}
                   <span className="relative z-10">{lang.label}</span>
                 </button>
               );
@@ -147,16 +157,24 @@ export function SiteHeader() {
             onClick={toggleTheme}
             aria-label={theme === 'dark' ? t('lightAria') : t('darkAria')}
             aria-pressed={theme === 'dark'}
-            className="inline-flex h-9 items-center gap-2 rounded-full border border-[var(--line)] px-3 font-mono-meta text-[11px] font-medium text-[var(--ink)] whitespace-nowrap shrink-0 transition-colors hover:border-[var(--ink)]"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[var(--line)] text-[var(--ink)] shrink-0 transition-colors hover:border-[var(--ink)]"
           >
-            {theme === 'dark' ? (
-              <Sun className="h-3.5 w-3.5" aria-hidden="true" />
-            ) : (
-              <Moon className="h-3.5 w-3.5" aria-hidden="true" />
-            )}
-            <span className="hidden sm:inline">
-              {theme === 'dark' ? t('dark') : t('light')}
-            </span>
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span
+                key={theme}
+                initial={{ opacity: 0, rotate: -75, scale: 0.7 }}
+                animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                exit={{ opacity: 0, rotate: 75, scale: 0.7 }}
+                transition={{ duration: 0.4, ease: EDITORIAL_EASE }}
+                className="inline-flex"
+              >
+                {theme === 'dark' ? (
+                  <Sun className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Moon className="h-4 w-4" aria-hidden="true" />
+                )}
+              </motion.span>
+            </AnimatePresence>
           </button>
 
           <button
@@ -177,7 +195,7 @@ export function SiteHeader() {
             initial={shouldReduceMotion ? false : { opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={shouldReduceMotion ? undefined : { opacity: 0, height: 0 }}
-            transition={{ duration: 0.25, ease: EDITORIAL_EASE }}
+            transition={{ duration: 0.4, ease: EDITORIAL_EASE }}
             className="overflow-hidden border-t border-[var(--line)] bg-[var(--bg)] md:hidden"
           >
             <nav aria-label={t('navLabel')} className="flex flex-col px-5 py-4">

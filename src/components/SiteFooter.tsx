@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
 import { profile } from '../data/profile';
+import { useTheme } from '../context/ThemeContext';
 import { useLanguage } from '../i18n';
 
 export function SiteFooter() {
   const { t } = useLanguage();
+  const { theme } = useTheme();
 
   return (
     <footer className="border-t border-[var(--line)] bg-[var(--bg)]">
@@ -14,11 +16,22 @@ export function SiteFooter() {
           className="inline-flex shrink-0 items-center transition-opacity hover:opacity-80"
         >
           {profile.logoUrl ? (
-            <img
-              src={profile.logoUrl}
-              alt={`${profile.displayName} logo`}
-              className="h-8 w-8 rounded-md border border-[var(--line)] object-cover"
-            />
+            <span className="inline-flex items-center">
+              <img
+                src={theme === 'dark' ? '/logo-dark.svg' : profile.logoUrl}
+                alt=""
+                aria-hidden="true"
+                className="h-11 w-11 shrink-0 object-contain"
+              />
+              <span className="flex flex-col leading-none">
+                <span className="text-[15px] font-bold tracking-[-0.04em] text-[var(--ink)]">
+                  shukrullakh.uz
+                </span>
+                <span className="mt-1.5 font-mono-meta text-[10px] tracking-[0.08em] text-[var(--muted)]">
+                  let it happen
+                </span>
+              </span>
+            </span>
           ) : (
             <span className="font-editorial text-xl font-semibold tracking-[-0.04em] text-[var(--ink)]">
               {profile.wordmark}
