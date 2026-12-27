@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Home -->
+  <url>
+    <loc>https://shukrullakh.uz/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://shukrullakh.uz/assets/hero.png</image:loc>
+      <image:title>Shukrullakh Nuriddinov — Software Engineer</image:title>
+      <image:caption>Portrait of Shukrullakh Nuriddinov, Software Engineer in Tashkent, Uzbekistan</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Projects Index -->
+  <url>
+    <loc>https://shukrullakh.uz/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study: TCamp -->
+  <url>
+    <loc>https://shukrullakh.uz/projects/talabacampus</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://shukrullakh.uz/assets/projects/tcamp-card.png</image:loc>
+      <image:title>TCamp — Social and Community Platform</image:title>
+      <image:caption>TCamp create account page interface built with Django REST Framework, React, and TypeScript</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Case Study: FinBridge -->
+  <url>
+    <loc>https://shukrullakh.uz/projects/finbridge</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Case Study: auto_premium -->
+  <url>
+    <loc>https://shukrullakh.uz/projects/auto-premium</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Case Study: Python Roadmap -->
+  <url>
+    <loc>https://shukrullakh.uz/projects/python-learn</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
