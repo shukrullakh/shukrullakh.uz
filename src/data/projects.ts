@@ -36,7 +36,7 @@ import type { Project } from '../types/portfolio';
  */
 export const projects: Project[] = [
   {
-    slug: 'talabacampus',
+    slug: 'tcamp',
     number: '01',
     name: 'TCamp',
     eyebrow: {

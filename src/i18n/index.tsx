@@ -69,7 +69,7 @@ const messages: Record<Locale, Dictionary> = {
     aboutLead:
       'I explore technology by building, experimenting, and refining. My focus is simple: understand the problem, engineer the solution, and make it work well.',
     aboutBody:
-      'I study Software Engineering at Tashkent University of Information Technologies (TUIT), developing practical software through continuous hands-on work.',
+      "I'm Shukrulloxon Nuriddinov, a Software Engineering student at Tashkent University of Information Technologies. My interests lie in backend development, software architecture, and building practical digital solutions. I combine academic learning with hands-on development, exploring ideas through independent projects and turning technical challenges into working software. I believe good engineering starts with understanding problems, not just writing code.",
     meet: 'Get in touch',
 
     // Skills / Focus section
@@ -177,7 +177,7 @@ const messages: Record<Locale, Dictionary> = {
     aboutLead:
       'Texnologiyani qurib, tajriba o‘tkazib va takomillashtirib o‘rganaman. Maqsadim oddiy: muammoni tushunish, yechimni muhandislik bilan yaratish va uni sifatli ishlatish.',
     aboutBody:
-      'Toshkent axborot texnologiyalari universitetida (TUIT) dasturiy injiniring yo‘nalishida tahsil olaman va amaliy loyihalar orqali tajriba orttiraman.',
+      "Men Shukrulloxon Nuriddinov, Toshkent axborot texnologiyalari universitetida Dasturiy injiniring yo‘nalishida tahsil olaman. Backend dasturlash, dasturiy ta’minot arxitekturasi va raqamli yechimlar yaratishga qiziqaman. Nazariy bilimlarimni amaliy tajriba bilan boyitib, mustaqil loyihalar ustida ishlayman va texnik muammolarga samarali yechimlar izlayman. Men uchun yaxshi muhandislik — muammoni chuqur anglash va unga to‘g‘ri yechim topishdan boshlanadi.",
     meet: 'Bog‘lanish',
 
     // Ko'nikmalar / Yo'nalish bo'limi

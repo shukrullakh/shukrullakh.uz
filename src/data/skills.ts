@@ -14,7 +14,7 @@ export const skills: Skill[] = [
     category: 'backend',
     state: 'active',
     stateLabel: { en: 'Engineering', uz: 'Muhandislik' },
-    evidence: '/projects/talabacampus',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '02',
@@ -30,7 +30,7 @@ export const skills: Skill[] = [
     category: 'backend',
     state: 'active',
     stateLabel: { en: 'Engineering', uz: 'Muhandislik' },
-    evidence: '/projects/talabacampus',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '04',
@@ -38,7 +38,7 @@ export const skills: Skill[] = [
     category: 'other',
     state: 'active',
     stateLabel: { en: 'Engineering', uz: 'Muhandislik' },
-    evidence: '/projects/finbridge',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '05',
@@ -46,7 +46,7 @@ export const skills: Skill[] = [
     category: 'frontend',
     state: 'active',
     stateLabel: { en: 'Engineering', uz: 'Muhandislik' },
-    evidence: '/projects/python-learn',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '06',
@@ -57,7 +57,7 @@ export const skills: Skill[] = [
     category: 'languages',
     state: 'active',
     stateLabel: { en: 'Languages', uz: 'Tillar' },
-    evidence: '/projects/talabacampus',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '07',
@@ -68,7 +68,7 @@ export const skills: Skill[] = [
     category: 'tools',
     state: 'active',
     stateLabel: { en: 'Frameworks', uz: 'Freymvorklar' },
-    evidence: '/projects/finbridge',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '08',
@@ -79,7 +79,7 @@ export const skills: Skill[] = [
     category: 'backend',
     state: 'active',
     stateLabel: { en: 'Databases', uz: 'Ma’lumotlar bazalari' },
-    evidence: '/projects/python-learn',
+    evidence: '/projects/tcamp',
   },
   {
     mark: '09',

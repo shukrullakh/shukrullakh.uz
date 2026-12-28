@@ -80,7 +80,7 @@ export function ProjectCaseStudyPage() {
           </span>
         </div>
 
-        <p className="font-editorial mt-6 max-w-2xl text-[clamp(1.25rem,2.5vw,1.95rem)] leading-[1.42] text-[var(--muted)]">
+        <p className="font-sans mt-6 max-w-2xl text-[clamp(1.25rem,2.5vw,1.95rem)] leading-[1.42] text-[var(--muted)]">
           {localized(project.summary, locale)}
         </p>
       </motion.div>
