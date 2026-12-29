@@ -109,7 +109,9 @@
   font-family: var(--font-mono);
   font-size: 0.75rem;
 }
-
+.font-geist {
+  font-family: "Geist Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
 .skip-link:focus {
   left: 1rem;
   top: 1rem;
