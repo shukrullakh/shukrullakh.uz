@@ -274,6 +274,7 @@ export const projects: Project[] = [
     tags: ['Python 3.12+', 'aiogram 3', 'SQLAlchemy 2', 'SQLite', 'PostgreSQL', 'Telegram Stars'],
     artTone: '3',
     links: [
+      { label: 'Live', href: 'https://t.me/anonimlinkuzbot' },
       { label: 'GitHub Repository', href: 'https://github.com/shukrullakh/anonimBot' },
     ],
     caseStudy: {
