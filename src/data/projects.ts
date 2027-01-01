@@ -248,4 +248,55 @@ export const projects: Project[] = [
       },
     },
   },
+  {
+    slug: 'anonim-bot',
+    number: '05',
+    name: 'anonimBot',
+    eyebrow: {
+      en: 'TELEGRAM BOT · PYTHON',
+      uz: 'TELEGRAM BOT · PYTHON',
+    },
+    summary: {
+      en: 'A Telegram bot for exchanging anonymous text, photo, and video messages via personal links with aiogram 3, SQLAlchemy 2, and Telegram Stars.',
+      uz: 'Shaxsiy havolalar orqali anonim matn, rasm va video almashishga mo‘ljallangan Telegram bot (aiogram 3, SQLAlchemy 2 va Telegram Stars).',
+    },
+    status: 'active',
+    statusLabel: {
+      en: 'Open Source',
+      uz: 'Ochiq kod',
+    },
+    featured: false,
+    role: {
+      en: 'Python Developer',
+      uz: 'Python dasturchi',
+    },
+    period: '2026',
+    tags: ['Python 3.12+', 'aiogram 3', 'SQLAlchemy 2', 'SQLite', 'PostgreSQL', 'Telegram Stars'],
+    artTone: '3',
+    links: [
+      { label: 'GitHub Repository', href: 'https://github.com/shukrullakh/anonimBot' },
+    ],
+    caseStudy: {
+      context: {
+        en: 'anonimBot is an asynchronous Python Telegram bot built with aiogram 3 and SQLAlchemy 2 (SQLite by default, optional PostgreSQL), supporting Uzbek, Russian, and English interfaces.',
+        uz: 'anonimBot — aiogram 3 va SQLAlchemy 2 asosidagi asinxron Telegram bot (standart SQLite, ixtiyoriy PostgreSQL) bo‘lib, o‘zbek, rus va ingliz tillarini qo‘llab-quvvatlaydi.',
+      },
+      problem: {
+        en: 'Anonymous messaging requires privacy-safe routing, spam/rate limiting, moderation controls, media handling without leaking IDs, and idempotent digital subscriptions.',
+        uz: 'Anonim yozishmalarda maxfiylikni saqlash, rate-limit va dublikatlarni cheklash, bloklash/shikoyat, media boshqaruvi hamda to‘lovlarning takrorlanmas ishlovi talab etiladi.',
+      },
+      approach: {
+        en: 'Structured into bot.py, config.py, handlers/, keyboards/, database/ (async engine and ORM models), services/ (messaging rules and report review), and tests/ (offline unittest suite with temporary SQLite), plus per-minute rate limits (3/5/10/20), blocking, reporting, and Telegram Stars checkout.',
+        uz: 'Loyiha bot.py, config.py, handlers/, keyboards/, database/ (asinxron dvigatel va modellar), services/ (qoidalar va hisobot tahlili) hamda tests/ qismlariga ajratilgan; 60 soniyalik limit, bloklash, shikoyat, /inbox tarixi va Telegram Stars to‘lovlari qo‘shilgan.',
+      },
+      contribution: {
+        en: 'Implemented the async bot architecture, personal and custom Premium username links, moderation/admin panel, Telegram Stars payment validation, and automated tests.',
+        uz: 'Asinxron bot arxitekturasi, shaxsiy va maxsus Premium havolalar, admin panel, Telegram Stars validatsiyasi hamda avtomatlashtirilgan testlarni ishlab chiqdim.',
+      },
+      outcome: {
+        en: 'Published as an open-source repository (7 commits) with setup docs, .env.example, optional PostgreSQL requirements, and offline unit tests.',
+        uz: 'Sozlash yo‘riqnomasi, .env.example, ixtiyoriy PostgreSQL talablari va offline unit testlari bilan GitHub’da ochiq repozitoriy (7 commit) sifatida joylashtirildi.',
+      },
+    },
+  },
 ];

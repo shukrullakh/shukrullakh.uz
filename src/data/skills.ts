@@ -90,6 +90,6 @@ export const skills: Skill[] = [
     category: 'tools',
     state: 'active',
     stateLabel: { en: 'Tools & Automation', uz: 'Vosita va avtomatizatsiya' },
-    evidence: '/projects/auto-premium',
+    evidence: '/projects/anonim-bot',
   },
 ];
